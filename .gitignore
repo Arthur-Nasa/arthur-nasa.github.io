@@ -1,56 +1,6 @@
-# Dependencies
-node_modules/
-.pnp
-.pnp.js
-
-# Next.js
-.next/
-out/
-
-# Build
-build/
-dist/
-gh-pages-dist/
-*.tsbuildinfo
-next-env.d.ts
-
-# Environment
-.env
-.env.local
-.env.production.local
-
-# Payload CMS
-media/
-src/app/(payload)/importMap.js
-lumex-payload/
-
-# OS
+/node_modules
+/.next
+/out
 .DS_Store
-Thumbs.db
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Debug & Temporary
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-*.log
-.ff_home/
-*.test.css.map
-
-# AI & LLM operational artifacts
-.antigravity/
-skills
-*skills_master_manual*.md
-.gemini/
-.claude/
-.cursor/
-.agent/
-.copilot/
-*.prompt.md
-
-
+*.tsbuildinfo
+.env*
